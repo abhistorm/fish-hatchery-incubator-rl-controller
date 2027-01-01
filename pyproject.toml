@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fish-hatchery-incubator-rl-controller"
+version = "1.0.0"
+description = "Fish hatchery egg-incubator / larval-tank control simulation with tabular Double Q-learning from scratch (synthetic simulation)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["numpy", "matplotlib"]
+
+[project.scripts]
+hatchery-rl = "hatchery_rl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

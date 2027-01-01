@@ -1,0 +1,281 @@
+{
+  "synthetic_simulation": true,
+  "training_episodes": 2500,
+  "seed": 42,
+  "eval_seeds_per_regime": 20,
+  "agent_updates": 840000,
+  "visited_state_fraction": 0.27976190476190477,
+  "final_50_episode_mean_reward": 126.22607408594651,
+  "results": {
+    "Double Q-learning (RL)": {
+      "normal": {
+        "total_reward": 164.66017308570645,
+        "energy_kwh": 266.8899999999998,
+        "exchange_hours": 54.25,
+        "survival": 0.9508490088191225,
+        "hatch_proxy": 0.898751819636358,
+        "in_band_pct": 100.0,
+        "stress_hours": 0.0,
+        "mean_temp_c": 27.45938698683819,
+        "mean_do_mg_l": 7.184320778079922,
+        "mean_ammonia_mg_l": 0.20829889307544253,
+        "n_episodes": 20.0
+      },
+      "cold_snap": {
+        "total_reward": 98.13811505728411,
+        "energy_kwh": 408.7699999999985,
+        "exchange_hours": 26.45,
+        "survival": 0.9504815872144899,
+        "hatch_proxy": 0.8993053770803681,
+        "in_band_pct": 97.52976190476191,
+        "stress_hours": 8.3,
+        "mean_temp_c": 26.869398102573417,
+        "mean_do_mg_l": 7.266150342877944,
+        "mean_ammonia_mg_l": 0.30616465519388525,
+        "n_episodes": 20.0
+      },
+      "high_stocking": {
+        "total_reward": 128.06661962303673,
+        "energy_kwh": 305.42999999999984,
+        "exchange_hours": 80.5,
+        "survival": 0.9508305058800619,
+        "hatch_proxy": 0.8999483083414859,
+        "in_band_pct": 98.77976190476191,
+        "stress_hours": 4.1,
+        "mean_temp_c": 27.43138292027954,
+        "mean_do_mg_l": 6.895684735525757,
+        "mean_ammonia_mg_l": 0.2657075896442394,
+        "n_episodes": 20.0
+      },
+      "heatwave_low_oxygen": {
+        "total_reward": -6682.910983788836,
+        "energy_kwh": 15.135,
+        "exchange_hours": 5.35,
+        "survival": 1.0515972262977311e-36,
+        "hatch_proxy": 9.249932618337337e-37,
+        "in_band_pct": 4.851190476190476,
+        "stress_hours": 319.7,
+        "mean_temp_c": 29.733583149101797,
+        "mean_do_mg_l": 1.4926633624517012,
+        "mean_ammonia_mg_l": 1.7380156393489592,
+        "n_episodes": 20.0
+      }
+    },
+    "Double Q-learning + safety guardrails": {
+      "normal": {
+        "total_reward": 164.66017308570645,
+        "energy_kwh": 266.8899999999998,
+        "exchange_hours": 54.25,
+        "survival": 0.9508490088191225,
+        "hatch_proxy": 0.898751819636358,
+        "in_band_pct": 100.0,
+        "stress_hours": 0.0,
+        "mean_temp_c": 27.45938698683819,
+        "mean_do_mg_l": 7.184320778079922,
+        "mean_ammonia_mg_l": 0.20829889307544253,
+        "n_episodes": 20.0
+      },
+      "cold_snap": {
+        "total_reward": 98.13811505728411,
+        "energy_kwh": 408.7699999999985,
+        "exchange_hours": 26.45,
+        "survival": 0.9504815872144899,
+        "hatch_proxy": 0.8993053770803681,
+        "in_band_pct": 97.52976190476191,
+        "stress_hours": 8.3,
+        "mean_temp_c": 26.869398102573417,
+        "mean_do_mg_l": 7.266150342877944,
+        "mean_ammonia_mg_l": 0.30616465519388525,
+        "n_episodes": 20.0
+      },
+      "high_stocking": {
+        "total_reward": 128.06661962303673,
+        "energy_kwh": 305.42999999999984,
+        "exchange_hours": 80.5,
+        "survival": 0.9508305058800619,
+        "hatch_proxy": 0.8999483083414859,
+        "in_band_pct": 98.77976190476191,
+        "stress_hours": 4.1,
+        "mean_temp_c": 27.43138292027954,
+        "mean_do_mg_l": 6.895684735525757,
+        "mean_ammonia_mg_l": 0.2657075896442394,
+        "n_episodes": 20.0
+      },
+      "heatwave_low_oxygen": {
+        "total_reward": -681.9585311491406,
+        "energy_kwh": 200.30999999999977,
+        "exchange_hours": 157.75,
+        "survival": 0.49888065525830916,
+        "hatch_proxy": 0.4551013275005781,
+        "in_band_pct": 17.99107142857143,
+        "stress_hours": 275.55,
+        "mean_temp_c": 28.657158054780997,
+        "mean_do_mg_l": 5.6529353809286444,
+        "mean_ammonia_mg_l": 0.16449740857368336,
+        "n_episodes": 20.0
+      }
+    },
+    "Fixed schedule": {
+      "normal": {
+        "total_reward": -49.28005589910699,
+        "energy_kwh": 313.60000000000093,
+        "exchange_hours": 28.0,
+        "survival": 0.8577500190489493,
+        "hatch_proxy": 0.8040637631037726,
+        "in_band_pct": 76.2202380952381,
+        "stress_hours": 79.9,
+        "mean_temp_c": 27.69910083780214,
+        "mean_do_mg_l": 7.700623995797125,
+        "mean_ammonia_mg_l": 0.29148762317072974,
+        "n_episodes": 20.0
+      },
+      "cold_snap": {
+        "total_reward": -2328.1184551733922,
+        "energy_kwh": 313.60000000000093,
+        "exchange_hours": 28.0,
+        "survival": 0.00020276731287503105,
+        "hatch_proxy": 0.00017233393363100748,
+        "in_band_pct": 2.3809523809523805,
+        "stress_hours": 328.0,
+        "mean_temp_c": 23.170280871226332,
+        "mean_do_mg_l": 8.484933272482198,
+        "mean_ammonia_mg_l": 0.2721702704394275,
+        "n_episodes": 20.0
+      },
+      "high_stocking": {
+        "total_reward": -401.45070434437145,
+        "energy_kwh": 313.60000000000093,
+        "exchange_hours": 28.0,
+        "survival": 0.646886176997106,
+        "hatch_proxy": 0.5989142244050845,
+        "in_band_pct": 36.87500000000001,
+        "stress_hours": 212.1,
+        "mean_temp_c": 28.177435106046453,
+        "mean_do_mg_l": 7.271943792774843,
+        "mean_ammonia_mg_l": 0.5142845160730256,
+        "n_episodes": 20.0
+      },
+      "heatwave_low_oxygen": {
+        "total_reward": -3764.808134505798,
+        "energy_kwh": 313.60000000000093,
+        "exchange_hours": 28.0,
+        "survival": 1.3654716158489036e-11,
+        "hatch_proxy": 1.1203491681611972e-11,
+        "in_band_pct": 1.3392857142857142,
+        "stress_hours": 331.5,
+        "mean_temp_c": 32.41284250282027,
+        "mean_do_mg_l": 6.583413240450929,
+        "mean_ammonia_mg_l": 0.3693244812812352,
+        "n_episodes": 20.0
+      }
+    },
+    "Threshold rule": {
+      "normal": {
+        "total_reward": 165.8076214902572,
+        "energy_kwh": 131.8750000000001,
+        "exchange_hours": 16.9,
+        "survival": 0.9508490088191225,
+        "hatch_proxy": 0.9078071749231265,
+        "in_band_pct": 100.0,
+        "stress_hours": 0.0,
+        "mean_temp_c": 26.91639972620522,
+        "mean_do_mg_l": 6.234623223942018,
+        "mean_ammonia_mg_l": 0.37569036215641055,
+        "n_episodes": 20.0
+      },
+      "cold_snap": {
+        "total_reward": 59.114067812421105,
+        "energy_kwh": 321.49999999999886,
+        "exchange_hours": 16.1,
+        "survival": 0.9478927078545605,
+        "hatch_proxy": 0.8952548982171045,
+        "in_band_pct": 94.1815476190476,
+        "stress_hours": 19.55,
+        "mean_temp_c": 26.466880450326993,
+        "mean_do_mg_l": 6.280589968358706,
+        "mean_ammonia_mg_l": 0.37534795922413255,
+        "n_episodes": 20.0
+      },
+      "high_stocking": {
+        "total_reward": 123.50711518910684,
+        "energy_kwh": 169.73000000000008,
+        "exchange_hours": 47.0,
+        "survival": 0.9508490088191225,
+        "hatch_proxy": 0.9072682624492743,
+        "in_band_pct": 100.0,
+        "stress_hours": 0.0,
+        "mean_temp_c": 26.904180015259577,
+        "mean_do_mg_l": 6.12201840172032,
+        "mean_ammonia_mg_l": 0.386219008617728,
+        "n_episodes": 20.0
+      },
+      "heatwave_low_oxygen": {
+        "total_reward": -413.0533507156291,
+        "energy_kwh": 160.95500000000024,
+        "exchange_hours": 211.2,
+        "survival": 0.7703418539696835,
+        "hatch_proxy": 0.7140916375931443,
+        "in_band_pct": 38.45238095238095,
+        "stress_hours": 206.8,
+        "mean_temp_c": 28.14286258460216,
+        "mean_do_mg_l": 5.563800343960435,
+        "mean_ammonia_mg_l": 0.13736093285851164,
+        "n_episodes": 20.0
+      }
+    },
+    "Greedy lookahead (privileged)": {
+      "normal": {
+        "total_reward": 185.66071744656486,
+        "energy_kwh": 106.58999999999995,
+        "exchange_hours": 12.75,
+        "survival": 0.9508490088191225,
+        "hatch_proxy": 0.8951484190353011,
+        "in_band_pct": 100.0,
+        "stress_hours": 0.0,
+        "mean_temp_c": 26.354866411666542,
+        "mean_do_mg_l": 6.544812250107961,
+        "mean_ammonia_mg_l": 0.4113983505033124,
+        "n_episodes": 20.0
+      },
+      "cold_snap": {
+        "total_reward": -172.30171648706778,
+        "energy_kwh": 284.98999999999927,
+        "exchange_hours": 4.25,
+        "survival": 0.9145840113927755,
+        "hatch_proxy": 0.8608168734813656,
+        "in_band_pct": 33.31845238095239,
+        "stress_hours": 224.05,
+        "mean_temp_c": 26.34764536584251,
+        "mean_do_mg_l": 6.539115802800349,
+        "mean_ammonia_mg_l": 0.5237646296871656,
+        "n_episodes": 20.0
+      },
+      "high_stocking": {
+        "total_reward": 162.33245497780365,
+        "energy_kwh": 148.38999999999993,
+        "exchange_hours": 43.9,
+        "survival": 0.9508490088191225,
+        "hatch_proxy": 0.8948716746428268,
+        "in_band_pct": 100.0,
+        "stress_hours": 0.0,
+        "mean_temp_c": 26.344760516613672,
+        "mean_do_mg_l": 6.5196300812777706,
+        "mean_ammonia_mg_l": 0.399580594608694,
+        "n_episodes": 20.0
+      },
+      "heatwave_low_oxygen": {
+        "total_reward": -96.69792671856321,
+        "energy_kwh": 188.35500000000002,
+        "exchange_hours": 148.5,
+        "survival": 0.90846310413851,
+        "hatch_proxy": 0.8397953819052171,
+        "in_band_pct": 67.4702380952381,
+        "stress_hours": 109.3,
+        "mean_temp_c": 28.195842894070758,
+        "mean_do_mg_l": 6.31738304865123,
+        "mean_ammonia_mg_l": 0.23768529584475528,
+        "n_episodes": 20.0
+      }
+    }
+  }
+}
